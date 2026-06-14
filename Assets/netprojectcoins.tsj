@@ -1,0 +1,14 @@
+{ "columns":4,
+ "image":"coin.png",
+ "imageheight":32,
+ "imagewidth":128,
+ "margin":0,
+ "name":"netprojectcoins",
+ "spacing":0,
+ "tilecount":4,
+ "tiledversion":"1.12.2",
+ "tileheight":32,
+ "tilewidth":32,
+ "type":"tileset",
+ "version":"1.10"
+}
